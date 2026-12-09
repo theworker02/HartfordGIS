@@ -1,0 +1,11 @@
+/* Minimal public-data documentation styling */
+:root { --ink: #172033; --muted: #526074; --accent: #1258a8; --surface: #f7f9fc; }
+body { color: var(--ink); background: var(--surface); }
+.page-header { background: #123c6d; }
+.main-content { max-width: 980px; }
+.main-content h1, .main-content h2, .main-content h3 { color: #123c6d; }
+.main-content table { display: table; width: 100%; border-collapse: collapse; }
+.main-content th { background: #e8f0fb; }
+.main-content th, .main-content td { border: 1px solid #c7d3e3; padding: .65rem; vertical-align: top; }
+.main-content blockquote { border-left-color: var(--accent); color: var(--muted); background: #edf4fc; padding: 1rem; }
+.main-content .button { display:inline-block; padding:.7rem 1rem; background:var(--accent); color:#fff; border-radius:4px; text-decoration:none; font-weight:600; }
