@@ -1,0 +1,2707 @@
+{
+  "type": "FeatureCollection",
+  "name": "road_centerlines_sample",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 17297,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.70276455376275,
+            41.725734116837394
+          ],
+          [
+            -72.70356605833906,
+            41.7256468003491
+          ],
+          [
+            -72.70359535169149,
+            41.72564364228994
+          ],
+          [
+            -72.70384798804741,
+            41.72561819414485
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17297,
+        "STREETNAME": "MOUNTAIN",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 257,
+        "LEFTTO": 277,
+        "RIGHTFROM": 258,
+        "RIGHTTO": 278,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "MOUNTAIN ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "MOUNTAIN",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{646526DD-1989-47EB-B031-B90D8EF6F206}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 298.7610734444167,
+        "ExternalStreetKey": "1001",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17298,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.70960318460534,
+            41.72581811861663
+          ],
+          [
+            -72.7096404787177,
+            41.72582628517164
+          ],
+          [
+            -72.709660073894,
+            41.72582606403973
+          ],
+          [
+            -72.71023579810638,
+            41.725794989971554
+          ],
+          [
+            -72.71151099595737,
+            41.72572804996778
+          ],
+          [
+            -72.7133037733347,
+            41.72562926024688
+          ],
+          [
+            -72.7133685128597,
+            41.725625490973485
+          ],
+          [
+            -72.71341261597684,
+            41.72562292243424
+          ],
+          [
+            -72.71370804046428,
+            41.725607790238385
+          ],
+          [
+            -72.71388465548344,
+            41.72559848240401
+          ],
+          [
+            -72.71416564283166,
+            41.725583487322865
+          ],
+          [
+            -72.71423911634537,
+            41.72558078135158
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17298,
+        "STREETNAME": "BRISTOL",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 1,
+        "LEFTTO": 99,
+        "RIGHTFROM": 2,
+        "RIGHTTO": 98,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "BRISTOL ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "BRISTOL",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{33C520B9-BD2F-43E6-AB23-3A80D3B6EE39}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 1269.1449314785336,
+        "ExternalStreetKey": "1002",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17299,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.70384798804741,
+            41.72561819414485
+          ],
+          [
+            -72.70418473896908,
+            41.72558407684543
+          ],
+          [
+            -72.70421039458496,
+            41.725581845046875
+          ],
+          [
+            -72.70426421507459,
+            41.72557716268587
+          ],
+          [
+            -72.70437701903664,
+            41.72556481101122
+          ],
+          [
+            -72.70447512493281,
+            41.72554844175335
+          ],
+          [
+            -72.70455042643897,
+            41.725539118671534
+          ],
+          [
+            -72.70461585506598,
+            41.72553450977646
+          ],
+          [
+            -72.70464524677965,
+            41.725532649573275
+          ],
+          [
+            -72.70471035290232,
+            41.72552853646747
+          ],
+          [
+            -72.70479352408924,
+            41.72552762788394
+          ],
+          [
+            -72.70489378178607,
+            41.72552544428702
+          ],
+          [
+            -72.70499510565028,
+            41.72552774515299
+          ],
+          [
+            -72.70509705031778,
+            41.7255331252487
+          ],
+          [
+            -72.70519752001294,
+            41.725542097155724
+          ],
+          [
+            -72.705290133333,
+            41.725548648282334
+          ],
+          [
+            -72.70539504721397,
+            41.725561362041624
+          ],
+          [
+            -72.7055164270595,
+            41.725575654327606
+          ],
+          [
+            -72.70563603940442,
+            41.72559166937408
+          ],
+          [
+            -72.70573240456123,
+            41.725603296012764
+          ],
+          [
+            -72.70582663460166,
+            41.725614278976174
+          ],
+          [
+            -72.705916763735,
+            41.72562207689838
+          ],
+          [
+            -72.70600228364687,
+            41.72563052931942
+          ],
+          [
+            -72.70605844552708,
+            41.72563546834427
+          ],
+          [
+            -72.70615052042514,
+            41.725648119262836
+          ],
+          [
+            -72.70623670407815,
+            41.72565666453214
+          ],
+          [
+            -72.70631666076514,
+            41.725663918029355
+          ],
+          [
+            -72.70637437176133,
+            41.72566908282014
+          ],
+          [
+            -72.70648983137298,
+            41.72567892615488
+          ],
+          [
+            -72.70658249284455,
+            41.7256858960319
+          ],
+          [
+            -72.7066466438601,
+            41.72569086536713
+          ],
+          [
+            -72.70671955281344,
+            41.7256928547477
+          ],
+          [
+            -72.70676959973281,
+            41.72569311505045
+          ],
+          [
+            -72.70682837808616,
+            41.725691883017554
+          ],
+          [
+            -72.70685867045778,
+            41.72569055231019
+          ],
+          [
+            -72.70690703516907,
+            41.7256866435261
+          ],
+          [
+            -72.7069522238617,
+            41.72567773812783
+          ],
+          [
+            -72.70696978162269,
+            41.725672542017314
+          ],
+          [
+            -72.70706276280134,
+            41.7256443153316
+          ],
+          [
+            -72.70708953030997,
+            41.72563860662128
+          ],
+          [
+            -72.70711040263548,
+            41.72563533560457
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17299,
+        "STREETNAME": "MOUNTAIN",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 279,
+        "LEFTTO": 289,
+        "RIGHTFROM": 280,
+        "RIGHTTO": 300,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "MOUNTAIN ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "MOUNTAIN",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{E2571EA1-AE6F-435B-8512-0D5755D87D19}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 900.4401460353395,
+        "ExternalStreetKey": "1003",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17300,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.6861702934327,
+            41.74574670185227
+          ],
+          [
+            -72.68632785605489,
+            41.745664441053094
+          ],
+          [
+            -72.6866766287948,
+            41.74546260927872
+          ],
+          [
+            -72.68697010184972,
+            41.745304473662415
+          ],
+          [
+            -72.68716939168587,
+            41.74518588798
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17300,
+        "STREETNAME": "NEW BRITAIN",
+        "STREETTYPE": "AVE",
+        "LEFTFROM": 93,
+        "LEFTTO": 127,
+        "RIGHTFROM": 94,
+        "RIGHTTO": 124,
+        "SPEED": 25,
+        "ROUTENUMBE": "529",
+        "HWYSHIELD": "S",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "NEW BRITAIN AV",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "NEW BRITAIN",
+        "CV_STTYPE": "AVE",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Minor - Arterial",
+        "GlobalID": "{F709FA09-8665-46A4-8BB1-DC2E562E2560}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 340.8253319302994,
+        "ExternalStreetKey": "1004",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17301,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.68717893509046,
+            41.74586637147951
+          ],
+          [
+            -72.68717897274018,
+            41.74586503248606
+          ],
+          [
+            -72.6871789664721,
+            41.74586424739142
+          ],
+          [
+            -72.68717894672987,
+            41.74586190386137
+          ],
+          [
+            -72.68717961811252,
+            41.745721577661385
+          ],
+          [
+            -72.68718350691665,
+            41.7454335883806
+          ],
+          [
+            -72.68717956676726,
+            41.745343913717186
+          ],
+          [
+            -72.68716939168587,
+            41.74518588798
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17301,
+        "STREETNAME": "BROAD",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 1726,
+        "LEFTTO": 1746,
+        "RIGHTFROM": 1725,
+        "RIGHTTO": 1771,
+        "SPEED": 30,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "BROAD ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "BROAD",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Minor - Arterial",
+        "GlobalID": "{EE8A3C49-5C7A-4769-84C3-ADC3A71DF8E8}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 248.05384475124836,
+        "ExternalStreetKey": "1005",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17302,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.69292794020656,
+            41.74630342513625
+          ],
+          [
+            -72.69296118448585,
+            41.746485311494816
+          ],
+          [
+            -72.69299536634787,
+            41.746685362446435
+          ],
+          [
+            -72.69303180277967,
+            41.74687591597622
+          ],
+          [
+            -72.69308276321907,
+            41.74712344635225
+          ],
+          [
+            -72.69313159866695,
+            41.747370077621426
+          ],
+          [
+            -72.69315521574231,
+            41.74750072007729
+          ],
+          [
+            -72.69316409764473,
+            41.74754309099294
+          ],
+          [
+            -72.69320310793536,
+            41.74774554547929
+          ],
+          [
+            -72.6932226593904,
+            41.74785683290608
+          ],
+          [
+            -72.69323361099232,
+            41.74793245719669
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17302,
+        "STREETNAME": "SUMMIT",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 263,
+        "LEFTTO": 289,
+        "RIGHTFROM": 262,
+        "RIGHTTO": 288,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "SUMMIT ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "SUMMIT",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{6A08BE7F-42F0-4E04-A087-B064FCE17FDB}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 599.4758142827504,
+        "ExternalStreetKey": "1006",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06114",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17303,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.69839241688922,
+            41.746333743463666
+          ],
+          [
+            -72.69846341975651,
+            41.746332679963466
+          ],
+          [
+            -72.69851879012788,
+            41.74633232633767
+          ],
+          [
+            -72.69856131210575,
+            41.7463319885898
+          ],
+          [
+            -72.6986892262755,
+            41.746332218018665
+          ],
+          [
+            -72.6988548326245,
+            41.74632804892204
+          ],
+          [
+            -72.6990773514066,
+            41.74632392402239
+          ],
+          [
+            -72.69929155525674,
+            41.74631960272611
+          ],
+          [
+            -72.69946847173468,
+            41.74631741375127
+          ],
+          [
+            -72.69962788015926,
+            41.746315106952565
+          ],
+          [
+            -72.69982725430938,
+            41.74631054493723
+          ],
+          [
+            -72.6999754497922,
+            41.74630805993657
+          ],
+          [
+            -72.7000054067844,
+            41.7463072686871
+          ],
+          [
+            -72.70002057805078,
+            41.74630647123065
+          ],
+          [
+            -72.70003695545975,
+            41.746305616298336
+          ],
+          [
+            -72.70007670564107,
+            41.74630279895526
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17303,
+        "STREETNAME": "CATHERINE",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 101,
+        "LEFTTO": 121,
+        "RIGHTFROM": 100,
+        "RIGHTTO": 122,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "CATHERINE ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "CATHERINE",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{E0A8589C-893B-4CA1-90F3-D6A8FDB5495C}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 459.8271000923524,
+        "ExternalStreetKey": "1007",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17304,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.70030518780536,
+            41.74734618035009
+          ],
+          [
+            -72.70026868036507,
+            41.74718620231833
+          ],
+          [
+            -72.70022226240074,
+            41.74696238021791
+          ],
+          [
+            -72.70016957171512,
+            41.74673330845961
+          ],
+          [
+            -72.70011585560403,
+            41.74649353039768
+          ],
+          [
+            -72.70009459080295,
+            41.74638440771375
+          ],
+          [
+            -72.70007670564107,
+            41.74630279895526
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17304,
+        "STREETNAME": "LEDGER",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 34,
+        "LEFTTO": 62,
+        "RIGHTFROM": 33,
+        "RIGHTTO": 61,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "LEDGER ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "LEDGER",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{B1DE0E1D-8368-4576-A5B0-D0561AA4C69D}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 385.2935440284044,
+        "ExternalStreetKey": "1008",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17305,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.68716326240174,
+            41.74754028100486
+          ],
+          [
+            -72.68716630244145,
+            41.74715082385137
+          ],
+          [
+            -72.68717526433994,
+            41.74672596875309
+          ],
+          [
+            -72.68717774473174,
+            41.74638283273696
+          ],
+          [
+            -72.68717794257438,
+            41.746209229142025
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17305,
+        "STREETNAME": "BROAD",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 1602,
+        "LEFTTO": 1694,
+        "RIGHTFROM": 1601,
+        "RIGHTTO": 1699,
+        "SPEED": 30,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "BROAD ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "BROAD",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Minor - Arterial",
+        "GlobalID": "{2C88CD26-3B14-4DE1-B298-7AE7C43DEE1D}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 485.0497322158605,
+        "ExternalStreetKey": "1009",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17306,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.70391113453566,
+            41.739579706815505
+          ],
+          [
+            -72.70407434292653,
+            41.73955848461283
+          ],
+          [
+            -72.70420051598141,
+            41.73954539761211
+          ],
+          [
+            -72.70433809612432,
+            41.739531127024094
+          ],
+          [
+            -72.70450895377611,
+            41.739527059189925
+          ],
+          [
+            -72.70454201991886,
+            41.73952912470231
+          ],
+          [
+            -72.70457629676449,
+            41.73953066426686
+          ],
+          [
+            -72.70460470964876,
+            41.7395329473029
+          ],
+          [
+            -72.70463575983658,
+            41.739536974889255
+          ],
+          [
+            -72.70467170649859,
+            41.73954357512336
+          ],
+          [
+            -72.70471039719851,
+            41.73955133177753
+          ],
+          [
+            -72.70474632218576,
+            41.73955770158653
+          ],
+          [
+            -72.70478280934995,
+            41.739567076880434
+          ],
+          [
+            -72.70482039104361,
+            41.73957827214761
+          ],
+          [
+            -72.70499593493592,
+            41.73963774606772
+          ],
+          [
+            -72.70514107096103,
+            41.73968592687342
+          ],
+          [
+            -72.7052089708006,
+            41.73970550350258
+          ],
+          [
+            -72.70525554946006,
+            41.73971429211199
+          ],
+          [
+            -72.70529096242078,
+            41.7397201017927
+          ],
+          [
+            -72.70532226607943,
+            41.73972341550156
+          ],
+          [
+            -72.70544229160856,
+            41.73973037208259
+          ],
+          [
+            -72.705472267624,
+            41.739730831177134
+          ],
+          [
+            -72.70550015096657,
+            41.739730567421674
+          ],
+          [
+            -72.70551016165948,
+            41.739730381743385
+          ],
+          [
+            -72.70557591502592,
+            41.739727177001306
+          ],
+          [
+            -72.70559263918167,
+            41.73972528164355
+          ],
+          [
+            -72.70562288493794,
+            41.739721522952216
+          ],
+          [
+            -72.70564448335452,
+            41.73971802364671
+          ],
+          [
+            -72.70568737844906,
+            41.73971190942209
+          ],
+          [
+            -72.70574840628451,
+            41.73970234982933
+          ],
+          [
+            -72.70579404202722,
+            41.739692059864964
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17306,
+        "STREETNAME": "NILAN",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 139,
+        "LEFTTO": 179,
+        "RIGHTFROM": 140,
+        "RIGHTTO": 178,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "NILAN ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "NILAN",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{A44109F7-8C9B-4CB1-BDFA-B4EEFF159060}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 529.7566822814416,
+        "ExternalStreetKey": "1010",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17307,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.68723274688821,
+            41.73996747069803
+          ],
+          [
+            -72.68725249851651,
+            41.73996618017837
+          ],
+          [
+            -72.68726854259306,
+            41.739963508014114
+          ],
+          [
+            -72.68733743127783,
+            41.73994418996011
+          ],
+          [
+            -72.68761286236466,
+            41.739861071968214
+          ],
+          [
+            -72.68790386461237,
+            41.739771259844495
+          ],
+          [
+            -72.68818894203778,
+            41.73968391899908
+          ],
+          [
+            -72.68843303004626,
+            41.739611455073366
+          ],
+          [
+            -72.68873865761499,
+            41.73952088003962
+          ],
+          [
+            -72.68883536427025,
+            41.739491116978165
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17307,
+        "STREETNAME": "ROXBURY",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 1,
+        "LEFTTO": 35,
+        "RIGHTFROM": 2,
+        "RIGHTTO": 36,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "ROXBURY ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "ROXBURY",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{36F9E8A0-F307-4766-AE16-677057F1FCCC}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 470.8756024819114,
+        "ExternalStreetKey": "1011",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06114",
+        "RightZipCode": "06114",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17308,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.66251082124185,
+            41.73830760024218
+          ],
+          [
+            -72.66242168967132,
+            41.738636282383275
+          ],
+          [
+            -72.66239376832146,
+            41.73874036107053
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17308,
+        "STREETNAME": "Rt 5/15 North",
+        "STREETTYPE": null,
+        "LEFTFROM": 0,
+        "LEFTTO": 0,
+        "RIGHTFROM": 0,
+        "RIGHTTO": 0,
+        "SPEED": 55,
+        "ROUTENUMBE": "5&15",
+        "HWYSHIELD": "US",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "F",
+        "FULLNAME": "Rt 5/15 North",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "Rt 5/15 North",
+        "CV_STTYPE": null,
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Principal Arterial - Other Expressway",
+        "GlobalID": "{D03B1F1C-4A10-4D28-A0B9-E851ED0E9381}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 160.89828238810483,
+        "ExternalStreetKey": "1012",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A15",
+        "LeftZipCode": "06114",
+        "RightZipCode": "06114",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "F"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17309,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.69171633873509,
+            41.73862664063006
+          ],
+          [
+            -72.69177040119908,
+            41.738610581530416
+          ],
+          [
+            -72.69191496420886,
+            41.73856543142129
+          ],
+          [
+            -72.69193015890917,
+            41.73856114142701
+          ],
+          [
+            -72.69197063488659,
+            41.738549135909636
+          ],
+          [
+            -72.6920175314456,
+            41.73853522972686
+          ],
+          [
+            -72.69206631970474,
+            41.738520726064266
+          ],
+          [
+            -72.69211905191268,
+            41.73850411355613
+          ],
+          [
+            -72.69216290948742,
+            41.738488720619415
+          ],
+          [
+            -72.69220756639042,
+            41.73847599891561
+          ],
+          [
+            -72.69226396280467,
+            41.738458842170644
+          ],
+          [
+            -72.69233518120387,
+            41.73843661868319
+          ],
+          [
+            -72.69238757364364,
+            41.73842323375706
+          ],
+          [
+            -72.69243832212554,
+            41.73840792913031
+          ],
+          [
+            -72.69249446667807,
+            41.73839462557338
+          ],
+          [
+            -72.69256034293473,
+            41.73837206750925
+          ],
+          [
+            -72.69261804057501,
+            41.73835436800814
+          ],
+          [
+            -72.69266537699667,
+            41.738340198123716
+          ],
+          [
+            -72.69269479693997,
+            41.73833009142893
+          ],
+          [
+            -72.69273105093893,
+            41.73831878942034
+          ],
+          [
+            -72.69277201714341,
+            41.73830765164571
+          ],
+          [
+            -72.6928023900051,
+            41.738300561733574
+          ],
+          [
+            -72.6928367621812,
+            41.73829207682318
+          ],
+          [
+            -72.69285590165804,
+            41.738289086455595
+          ],
+          [
+            -72.69288121149255,
+            41.738286313942325
+          ],
+          [
+            -72.69291360175396,
+            41.73828523192104
+          ],
+          [
+            -72.69293988847033,
+            41.73828453990832
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17309,
+        "STREETNAME": "ROXBURY",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 103,
+        "LEFTTO": 133,
+        "RIGHTFROM": 104,
+        "RIGHTTO": 134,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "ROXBURY ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "ROXBURY",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{D5959C8D-2D7C-4FF2-8918-C078A271D031}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 357.73083944671504,
+        "ExternalStreetKey": "1013",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06114",
+        "RightZipCode": "06114",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17310,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.66549377406092,
+            41.76059935214289
+          ],
+          [
+            -72.66556927170072,
+            41.76083142253332
+          ],
+          [
+            -72.66563825450496,
+            41.7609843516604
+          ],
+          [
+            -72.66581386876283,
+            41.761341310516904
+          ],
+          [
+            -72.66596044694747,
+            41.76162670428799
+          ],
+          [
+            -72.6660549747845,
+            41.76180449021203
+          ],
+          [
+            -72.66615965690916,
+            41.762010510812765
+          ],
+          [
+            -72.66630086415857,
+            41.76228499177616
+          ],
+          [
+            -72.66638575283564,
+            41.762449866613025
+          ],
+          [
+            -72.6664970996556,
+            41.76266210735043
+          ],
+          [
+            -72.66658754408104,
+            41.76284273265908
+          ],
+          [
+            -72.66668446942876,
+            41.76302902939629
+          ],
+          [
+            -72.66679644997961,
+            41.76325711561387
+          ],
+          [
+            -72.66689315298088,
+            41.763446307834336
+          ],
+          [
+            -72.66699758940644,
+            41.76365053786327
+          ],
+          [
+            -72.66706844737283,
+            41.763792050784744
+          ],
+          [
+            -72.66714857605564,
+            41.76397917210127
+          ],
+          [
+            -72.66721933511565,
+            41.76418680854342
+          ],
+          [
+            -72.66725540868596,
+            41.76431157832486
+          ],
+          [
+            -72.6672754943938,
+            41.76441543642486
+          ],
+          [
+            -72.66729922562065,
+            41.76452942307386
+          ],
+          [
+            -72.66730962669772,
+            41.764607810947574
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17310,
+        "STREETNAME": "I 91 North",
+        "STREETTYPE": null,
+        "LEFTFROM": 0,
+        "LEFTTO": 0,
+        "RIGHTFROM": 0,
+        "RIGHTTO": 0,
+        "SPEED": 55,
+        "ROUTENUMBE": "91",
+        "HWYSHIELD": "I",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "F",
+        "FULLNAME": "I 91",
+        "DIRECTION": "NORTH",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "I 91",
+        "CV_STTYPE": null,
+        "CV_STSUFFIX": "N",
+        "SYMBOLOGY": "Principal Arterial - Interstate",
+        "GlobalID": "{59469F22-0D89-4228-A331-DC853F7276C3}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 1546.0708007895512,
+        "ExternalStreetKey": "1014",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A15",
+        "LeftZipCode": "06103",
+        "RightZipCode": "06103",
+        "ToElevation": 1,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "F"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17311,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.67740594204,
+            41.77099413483242
+          ],
+          [
+            -72.6774250805408,
+            41.771001325698094
+          ],
+          [
+            -72.67752362265479,
+            41.77103990615072
+          ],
+          [
+            -72.67752786229941,
+            41.7710414373558
+          ],
+          [
+            -72.67771610690374,
+            41.771109808484006
+          ],
+          [
+            -72.67786719678215,
+            41.77116352902102
+          ],
+          [
+            -72.67788603545993,
+            41.77117014619438
+          ],
+          [
+            -72.67813973891221,
+            41.77126483614552
+          ],
+          [
+            -72.67826123831502,
+            41.77131216819773
+          ],
+          [
+            -72.67828338827519,
+            41.77132126836904
+          ],
+          [
+            -72.67833417393048,
+            41.77134212882025
+          ],
+          [
+            -72.67834296775632,
+            41.77134574038749
+          ],
+          [
+            -72.67852997768293,
+            41.771411773869424
+          ],
+          [
+            -72.67862217785107,
+            41.771441619754235
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17311,
+        "STREETNAME": "CHAPEL ST NORTH",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 0,
+        "LEFTTO": 0,
+        "RIGHTFROM": 170,
+        "RIGHTTO": 198,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "F",
+        "FULLNAME": "CHAPEL ST NORTH",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "CHAPEL",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": "N",
+        "SYMBOLOGY": "Collector",
+        "GlobalID": "{5BDAE368-43B9-493E-A951-348058CD3EEC}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 369.7730469341002,
+        "ExternalStreetKey": "1015",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06103",
+        "RightZipCode": "06103",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17312,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.66278094414031,
+            41.75192164486651
+          ],
+          [
+            -72.66267477634182,
+            41.751826466455974
+          ],
+          [
+            -72.66251547245265,
+            41.751686090861035
+          ],
+          [
+            -72.66231283434608,
+            41.75151049186267
+          ],
+          [
+            -72.66214724331722,
+            41.751365253621216
+          ],
+          [
+            -72.66203185160087,
+            41.75126336921377
+          ],
+          [
+            -72.66189420582415,
+            41.75114183497006
+          ],
+          [
+            -72.66172475530678,
+            41.75098976802502
+          ],
+          [
+            -72.66158390970125,
+            41.75086669958728
+          ],
+          [
+            -72.66152839717745,
+            41.750807454378766
+          ],
+          [
+            -72.66149467256459,
+            41.75076361895086
+          ],
+          [
+            -72.66148283083464,
+            41.75074018183901
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17312,
+        "STREETNAME": "HENDRICXSEN",
+        "STREETTYPE": "AVE",
+        "LEFTFROM": 50,
+        "LEFTTO": 90,
+        "RIGHTFROM": 49,
+        "RIGHTTO": 89,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "HENDRICXSEN AV",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "HENDRICXSEN",
+        "CV_STTYPE": "AVE",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{1189B682-684B-4317-B69F-85DA6D289DCB}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 558.3941990330376,
+        "ExternalStreetKey": "1016",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06106",
+        "RightZipCode": "06106",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17313,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.69081737416901,
+            41.77414886937461
+          ],
+          [
+            -72.6907786086531,
+            41.77427077221899
+          ],
+          [
+            -72.69074913640883,
+            41.774384092237845
+          ],
+          [
+            -72.69070939121747,
+            41.774525775476434
+          ],
+          [
+            -72.69068238681331,
+            41.774626220900885
+          ],
+          [
+            -72.69064216499,
+            41.77476413581111
+          ],
+          [
+            -72.69060512006706,
+            41.77490305361117
+          ],
+          [
+            -72.69057494523614,
+            41.77501841264973
+          ],
+          [
+            -72.69054758824744,
+            41.77512675853803
+          ],
+          [
+            -72.69053356808038,
+            41.77516856610282
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17313,
+        "STREETNAME": "HUNTINGTON",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 107,
+        "LEFTTO": 137,
+        "RIGHTFROM": 108,
+        "RIGHTTO": 128,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "HUNTINGTON ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "HUNTINGTON",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{4A1E170E-7CFC-42AA-B8BA-139E1DB0EF15}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 379.6017360835081,
+        "ExternalStreetKey": "1018",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06105",
+        "RightZipCode": "06105",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17314,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.71143642432995,
+            41.7740125668998
+          ],
+          [
+            -72.71137278705407,
+            41.77415356498645
+          ],
+          [
+            -72.71126764832248,
+            41.774369509774985
+          ],
+          [
+            -72.7111579617005,
+            41.774594173800274
+          ],
+          [
+            -72.7110817514912,
+            41.77474766815508
+          ],
+          [
+            -72.71096716519293,
+            41.77498570008462
+          ],
+          [
+            -72.71085716206518,
+            41.77520844839493
+          ],
+          [
+            -72.71078199373949,
+            41.77536441004859
+          ],
+          [
+            -72.71076129745494,
+            41.77541535035037
+          ],
+          [
+            -72.71074274707217,
+            41.77545150801019
+          ],
+          [
+            -72.71058413495281,
+            41.77575639441791
+          ],
+          [
+            -72.71052642537975,
+            41.77589196921575
+          ],
+          [
+            -72.71045375131878,
+            41.776048908145675
+          ],
+          [
+            -72.71038514340547,
+            41.77619349418247
+          ],
+          [
+            -72.71033115654969,
+            41.77631767310438
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17314,
+        "STREETNAME": "WHITNEY",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 225,
+        "LEFTTO": 279,
+        "RIGHTFROM": 226,
+        "RIGHTTO": 280,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "WHITNEY ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "WHITNEY",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Minor - Arterial",
+        "GlobalID": "{05EF9A7A-47B3-42A4-942C-359596DB00F1}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 892.5861920422003,
+        "ExternalStreetKey": "1019",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06105",
+        "RightZipCode": "06105",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17315,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.68806936890684,
+            41.768080824686024
+          ],
+          [
+            -72.68807079756324,
+            41.76810224115234
+          ],
+          [
+            -72.68807619307978,
+            41.768255775562096
+          ],
+          [
+            -72.68808460523358,
+            41.76848623071319
+          ],
+          [
+            -72.6880880047353,
+            41.76876411757337
+          ],
+          [
+            -72.6880894921432,
+            41.76887615364007
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17315,
+        "STREETNAME": "ASYLUM",
+        "STREETTYPE": "PL",
+        "LEFTFROM": 1,
+        "LEFTTO": 49,
+        "RIGHTFROM": 2,
+        "RIGHTTO": 48,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "ASYLUM PL",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "ASYLUM",
+        "CV_STTYPE": "PL",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Collector",
+        "GlobalID": "{0501919C-D758-4FD5-910A-6D90791DA010}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 289.8806136689358,
+        "ExternalStreetKey": "1020",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06119",
+        "RightZipCode": "06119",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17316,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.67572406227717,
+            41.767166867534534
+          ],
+          [
+            -72.6756309880311,
+            41.76779549080755
+          ],
+          [
+            -72.67560653863634,
+            41.7680055525789
+          ],
+          [
+            -72.67558935641473,
+            41.76815319725353
+          ],
+          [
+            -72.67555618088589,
+            41.7684731443667
+          ],
+          [
+            -72.67552644030523,
+            41.76875710859281
+          ],
+          [
+            -72.67551603929688,
+            41.76883539899672
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17316,
+        "STREETNAME": "TRUMBULL",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 171,
+        "LEFTTO": 301,
+        "RIGHTFROM": 0,
+        "RIGHTTO": 0,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "T",
+        "FULLNAME": "TRUMBULL ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "TRUMBULL",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Minor - Arterial",
+        "GlobalID": "{F8385EA7-1FD5-4C09-BB98-3A1CB5D55AF9}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 610.7103706101092,
+        "ExternalStreetKey": "1021",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06103",
+        "RightZipCode": "06103",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17317,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.67548270148396,
+            41.76781836488841
+          ],
+          [
+            -72.67547935312203,
+            41.76784148349297
+          ],
+          [
+            -72.67546892632467,
+            41.76793897224401
+          ],
+          [
+            -72.67546368863022,
+            41.76799535571292
+          ],
+          [
+            -72.67544970700146,
+            41.76814585925139
+          ],
+          [
+            -72.6754240209419,
+            41.76841356578042
+          ],
+          [
+            -72.67539266045223,
+            41.768614220822116
+          ],
+          [
+            -72.67534978898878,
+            41.76882142479175
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17317,
+        "STREETNAME": "TRUMBULL",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 0,
+        "LEFTTO": 0,
+        "RIGHTFROM": 222,
+        "RIGHTTO": 300,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "F",
+        "FULLNAME": "TRUMBULL ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "TRUMBULL",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Minor - Arterial",
+        "GlobalID": "{993778B1-8801-4FCD-A2D2-51B1D325B60C}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 367.5057517936033,
+        "ExternalStreetKey": "1022",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06103",
+        "RightZipCode": "06103",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17318,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.71373396789343,
+            41.770356951861636
+          ],
+          [
+            -72.71373311751725,
+            41.77035928244726
+          ],
+          [
+            -72.71365641364721,
+            41.77056222441487
+          ],
+          [
+            -72.71359428202705,
+            41.770745151870074
+          ],
+          [
+            -72.71350249321216,
+            41.77099279896022
+          ],
+          [
+            -72.71342236488861,
+            41.771213572616965
+          ],
+          [
+            -72.71334702742315,
+            41.77142293948972
+          ],
+          [
+            -72.71334257380215,
+            41.771435243268954
+          ],
+          [
+            -72.71324893267786,
+            41.771693880651924
+          ],
+          [
+            -72.7131755669402,
+            41.771901335011485
+          ],
+          [
+            -72.71306267784429,
+            41.77220648115521
+          ],
+          [
+            -72.712987074,
+            41.772421023568036
+          ],
+          [
+            -72.71286472845284,
+            41.7727588399149
+          ],
+          [
+            -72.71277226827988,
+            41.77301105236788
+          ],
+          [
+            -72.71265897584466,
+            41.77331576989451
+          ],
+          [
+            -72.71265556102392,
+            41.773324953714464
+          ],
+          [
+            -72.71251387994947,
+            41.77371557980249
+          ],
+          [
+            -72.71241878344262,
+            41.77398880418049
+          ],
+          [
+            -72.71234441020144,
+            41.7741988233807
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17318,
+        "STREETNAME": "OXFORD",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 209,
+        "LEFTTO": 297,
+        "RIGHTFROM": 214,
+        "RIGHTTO": 304,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "OXFORD ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "OXFORD",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{F8EDE10B-3C53-40FC-AD60-DA8CA58DD4FB}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 1450.3971022484939,
+        "ExternalStreetKey": "1023",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06105",
+        "RightZipCode": "06105",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17319,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.69105936881424,
+            41.78024694054624
+          ],
+          [
+            -72.69103749501069,
+            41.78033608267657
+          ],
+          [
+            -72.69100241235083,
+            41.780447621612
+          ],
+          [
+            -72.69096908240373,
+            41.78058741153467
+          ],
+          [
+            -72.69094630752397,
+            41.78070276588387
+          ],
+          [
+            -72.69092350456833,
+            41.7808251295264
+          ],
+          [
+            -72.69091021421762,
+            41.78091327665745
+          ],
+          [
+            -72.69087877425797,
+            41.781058657538196
+          ],
+          [
+            -72.69084675110373,
+            41.78122394168542
+          ],
+          [
+            -72.69081674012737,
+            41.78136157886772
+          ],
+          [
+            -72.69078645038714,
+            41.78152697105003
+          ],
+          [
+            -72.69076226541567,
+            41.78166089816657
+          ],
+          [
+            -72.69072668500729,
+            41.78183392777088
+          ],
+          [
+            -72.69069526867528,
+            41.78198096882412
+          ],
+          [
+            -72.69066542952484,
+            41.7821260072319
+          ],
+          [
+            -72.6906461557297,
+            41.782229093745194
+          ],
+          [
+            -72.69062600849439,
+            41.78233324462184
+          ],
+          [
+            -72.69061405851721,
+            41.782454101235544
+          ],
+          [
+            -72.69060890538928,
+            41.78254318877889
+          ],
+          [
+            -72.69060825775985,
+            41.782658384357894
+          ],
+          [
+            -72.69060784782819,
+            41.78284108916485
+          ],
+          [
+            -72.69061191693574,
+            41.78299348274253
+          ],
+          [
+            -72.69063534255592,
+            41.78320892003324
+          ],
+          [
+            -72.69065595726651,
+            41.78339068038902
+          ],
+          [
+            -72.69067603071609,
+            41.783587311624125
+          ],
+          [
+            -72.69069866038222,
+            41.7837681679153
+          ],
+          [
+            -72.69072666063097,
+            41.78393334576219
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17319,
+        "STREETNAME": "EDGEWOOD",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 101,
+        "LEFTTO": 211,
+        "RIGHTFROM": 102,
+        "RIGHTTO": 210,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "T",
+        "FULLNAME": "EDGEWOOD ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "EDGEWOOD",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{ED316CF4-20DB-4707-B3E9-E65D63F6D0A9}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 1354.3020355716744,
+        "ExternalStreetKey": "1024",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06112",
+        "RightZipCode": "06112",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17320,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.69105936881424,
+            41.78024694054624
+          ],
+          [
+            -72.69122687631723,
+            41.78031269886162
+          ],
+          [
+            -72.69138275918772,
+            41.78036872003954
+          ],
+          [
+            -72.69160600444424,
+            41.78045383416266
+          ],
+          [
+            -72.69177593306635,
+            41.78051867080716
+          ],
+          [
+            -72.6919580994316,
+            41.780576691778705
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17320,
+        "STREETNAME": "ALBANY",
+        "STREETTYPE": "AVE",
+        "LEFTFROM": 877,
+        "LEFTTO": 935,
+        "RIGHTFROM": 878,
+        "RIGHTTO": 936,
+        "SPEED": 45,
+        "ROUTENUMBE": "44",
+        "HWYSHIELD": "S",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "ALBANY AV",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "ALBANY",
+        "CV_STTYPE": "AVE",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Principal Arterial - Other",
+        "GlobalID": "{F0AD2C07-B89D-4ADF-AFF2-569190503B0F}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 273.1077296607805,
+        "ExternalStreetKey": "1025",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A31",
+        "LeftZipCode": "06112",
+        "RightZipCode": "06112",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17321,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.68415291043875,
+            41.78018037103619
+          ],
+          [
+            -72.68426316941027,
+            41.78020774629302
+          ],
+          [
+            -72.68453856539995,
+            41.78027164669796
+          ],
+          [
+            -72.68475439959714,
+            41.78032631103327
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17321,
+        "STREETNAME": "MATHER",
+        "STREETTYPE": "ST",
+        "LEFTFROM": 161,
+        "LEFTTO": 185,
+        "RIGHTFROM": 160,
+        "RIGHTTO": 184,
+        "SPEED": 25,
+        "ROUTENUMBE": null,
+        "HWYSHIELD": " ",
+        "LEFTTOWN": "HARTFORD",
+        "RIGHTTOWN": "HARTFORD",
+        "STATUS": "ACTIVE",
+        "ONEWAY": "B",
+        "FULLNAME": "MATHER ST",
+        "DIRECTION": " ",
+        "CV_STPREFIX": null,
+        "CV_STNAME": "MATHER",
+        "CV_STTYPE": "ST",
+        "CV_STSUFFIX": null,
+        "SYMBOLOGY": "Local",
+        "GlobalID": "{C3680CFA-6BE2-4BE3-BE17-EB8C4F74CD4D}",
+        "OWNERSHIP": "Public",
+        "Shape.STLength()": 172.47292937280642,
+        "ExternalStreetKey": "1027",
+        "RoutingStreetExternalKey": null,
+        "LeftCityCode": "37070",
+        "RightCityCode": "37070",
+        "LeftCountyCode": "003",
+        "RightCountyCode": "003",
+        "LeftState": "CT",
+        "RightState": "CT",
+        "FeatureTypeCode": "A41",
+        "LeftZipCode": "06120",
+        "RightZipCode": "06112",
+        "ToElevation": 0,
+        "FromElevation": 0,
+        "LocationName": null,
+        "LeftCityName": "HARTFORD",
+        "RightCityName": "HARTFORD",
+        "LeftCountyName": "HARTFORD",
+        "RightCountyName": "HARTFORD",
+        "SPEEDCAD": 15,
+        "ONEWAYCAD": "B"
+      }
+    }
+  ]
+}
