@@ -5,11 +5,23 @@ title: Hartford Road Infrastructure Dataset
 
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 
+<div class="brand-lockup">
+  <img src="{{ '/assets/hartfordgis-mark.svg' | relative_url }}" alt="HartfordGIS original road-grid and river compass mark">
+  <div>
+    <p class="brand-kicker">HARTFORDGIS</p>
+    <p class="brand-subtitle">Public infrastructure reference</p>
+  </div>
+</div>
+
 # Hartford Road Infrastructure Dataset
 
 Public-source road, accessibility, mobility, civic, structure, and pavement-marking reference data for Hartford, Connecticut, with Greater Hartford and Central Connecticut supplements.
 
 [Download the latest release](https://github.com/theworker02/HartfordGIS/releases/latest){: .button }
+
+<div class="attribution-note">
+<strong>Source attribution, not affiliation.</strong> This independent project includes public records published by the City of Hartford and other agencies. HartfordGIS is not affiliated with, endorsed by, or an official product of the City of Hartford. The original HartfordGIS mark is not the City seal.
+</div>
 
 ## Built for responsible reuse
 
