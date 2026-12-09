@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">HartfordGIS original mark</title>
+  <desc id="desc">An original blue road-grid and river compass icon; it is not the City of Hartford seal.</desc>
+  <rect width="256" height="256" rx="44" fill="#123c6d"/>
+  <path d="M48 68h160M48 128h160M48 188h160M72 44v168M128 44v168M184 44v168" stroke="#a7c6ed" stroke-width="10" stroke-linecap="round" opacity=".86"/>
+  <path d="M34 176c31-31 50-49 78-62 29-13 49-29 75-73 12-20 25-36 36-48" fill="none" stroke="#f6c65b" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="26" fill="#fff"/>
+  <path d="M128 89l12 39-12 39-12-39z" fill="#1258a8"/>
+  <path d="M89 128l39-12 39 12-39 12z" fill="#f6c65b"/>
+</svg>
