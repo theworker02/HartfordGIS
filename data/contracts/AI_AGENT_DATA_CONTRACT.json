@@ -1,0 +1,32 @@
+{
+  "contract_version": "1.0.0",
+  "title": "Hartford Road Infrastructure AI Agent Contract",
+  "purpose": "Rules for safe, reproducible retrieval and spatial use of the public-source Hartford infrastructure package.",
+  "coordinate_reference_system": "EPSG:4326",
+  "geometry_rule": "Use GeoJSON for all spatial calculations and rendering. CSV is a companion table and does not retain full line or polygon geometry.",
+  "provenance_rule": "Every result must identify dataset_id, publisher, source_endpoint, retrieved_utc, and any transformation or filter applied.",
+  "authority_rule": "Prefer current responsible-agency records over derived package layers. Never infer legal, operational, maintenance, or ownership authority from proximity alone.",
+  "temporal_rule": "Treat this package as a snapshot. Do not claim current conditions, real-time status, or construction completion without checking the responsible publisher.",
+  "safety_rule": "Do not use the package for signal control, dispatch, enforcement, utility locating, construction staking, or real-time routing. Do not reconstruct excluded operational access details.",
+  "spatial_join_rule": "A spatial match is analytical only unless the source provides a shared stable identifier or the user supplies an approved reconciliation method.",
+  "standards_overlay_rule": "CTDOT and FHWA pavement-marking dimensions in PAVEMENT_MARKING_STANDARDS_SOURCES.md are design references only. Keep them separate from City-published as-built geometry and return unknown when no feature-level measurement is documented.",
+  "datasets": [
+    {"dataset_id": "road_centerlines", "use": "Street hierarchy, addressing context, and road-network reference", "geometry": "LineString", "authority": "City of Hartford"},
+    {"dataset_id": "pavement_markings", "use": "Published line-marking geometry", "geometry": "LineString and MultiLineString", "authority": "City of Hartford"},
+    {"dataset_id": "pavement_marking_points", "use": "Published symbols and discrete marking locations", "geometry": "Point", "authority": "City of Hartford"},
+    {"dataset_id": "pavement_marking_placement", "use": "Derived 3D-placement anchors and orientation summaries; defer to source GeoJSON for complete lines", "geometry": "CSV companion", "authority": "Derived from City of Hartford source layers"},
+    {"dataset_id": "central_ct_state_routes", "use": "Regional CTDOT state-maintained road reference", "geometry": "LineString", "authority": "Connecticut Department of Transportation"},
+    {"dataset_id": "central_ct_local_roads", "use": "Regional CTDOT local-road reference", "geometry": "LineString", "authority": "Connecticut Department of Transportation"},
+    {"dataset_id": "central_ct_culverts", "use": "Public structural and drainage context", "geometry": "Point", "authority": "Connecticut Department of Transportation"}
+  ],
+  "required_response_fields": ["dataset_id", "publisher", "retrieved_utc", "spatial_filter_or_query", "limitations"],
+  "agent_workflow": [
+    "Read the applicable catalog before analysis.",
+    "Select the smallest authoritative layer that answers the request.",
+    "Perform spatial operations on GeoJSON in EPSG:4326 or a documented projected CRS.",
+    "Preserve original feature identifiers and label any derived identifier as derived.",
+    "Return limitations, snapshot date, and source provenance with the result.",
+    "Escalate to the responsible agency where accuracy, currentness, legal status, or safety is material."
+  ]
+}
+
