@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description }}">
+  <title>{{ page.title }} · {{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="HartfordGIS home">
+        <img src="{{ '/assets/hartfordgis-mark.svg' | relative_url }}" alt="">
+        <span><strong>HARTFORDGIS</strong><small>Public infrastructure reference</small></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="{{ '/' | relative_url }}">Overview</a>
+        <a href="{{ '/using-the-data/' | relative_url }}">Use</a>
+        <a href="{{ '/data-catalog/' | relative_url }}">Catalog</a>
+        <a href="{{ '/methodology/' | relative_url }}">Method</a>
+        <a href="{{ '/quality/' | relative_url }}">Quality</a>
+        <a href="https://github.com/theworker02/HartfordGIS/releases/latest">Download</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="shell page-content">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div><strong>HartfordGIS</strong><p>Independent public-source infrastructure reference.</p></div>
+      <div><strong>Data status</strong><p>Snapshot reference, not an agency system of record.</p></div>
+      <div><strong>Source attribution</strong><p>Includes public records from City of Hartford and other agencies. Not affiliated or endorsed.</p></div>
+    </div>
+  </footer>
+</body>
+</html>
