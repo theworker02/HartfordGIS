@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Hartford Road Infrastructure Dataset
+message: If you use this public-source reference package, please cite the release version and source catalogs.
+type: dataset
+authors:
+  - name: theworker02
+repository-code: https://github.com/theworker02/HartfordGIS
+url: https://theworker02.github.io/HartfordGIS/
+version: 2026.12.08
+date-released: 2026-12-09
